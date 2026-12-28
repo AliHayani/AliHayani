@@ -1,0 +1,29 @@
+# Draws the contribution snake once a day and keeps it on the "output" branch.
+name: Snake
+on:
+  schedule:
+    - cron: "20 4 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  snake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg?color_snake=#5b2bd6&color_dots=#ebedf0,#d6ccff,#ad96f7,#7c5cf0,#4a1fc0
+            dist/snake-dark.svg?color_snake=#ffffff&color_dots=#161b22,#2e1a66,#4a25ad,#6d3df0,#a78bfa
+      - env:
+          TOKEN: ${{ github.token }}
+        run: |
+          cd dist
+          git init -q -b output
+          git add snake.svg snake-dark.svg
+          git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -qm "Update the snake"
+          git push -qf "https://x-access-token:$TOKEN@github.com/$GITHUB_REPOSITORY" output
