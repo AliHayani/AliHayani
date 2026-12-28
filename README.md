@@ -1,23 +1,21 @@
-<img src="./header.svg" width="100%" alt="Ali Hayani Mounir. I make apps. The loud one is Soulleak.">
+<img src="./header.svg" width="100%" alt="Ali Hayani Mounir, computer engineering student at EMSI">
 
-Fourth-year computer engineering student at EMSI, building desktop and web apps.
+Hi, I'm Ali. I'm in my 4th year, and right now I'm working on Soulleak, a music player for Windows.
 
 ## Soulleak
 
-<a href="https://alihayani.github.io/soulleak/"><img src="./soulleak.png" width="100%" alt="Soulleak: your music, messed up on purpose"></a>
+<a href="https://alihayani.github.io/soulleak/"><img src="./soulleak.png" width="100%" alt="Soulleak"></a>
 
-A free music app for Windows. It plays YouTube Music, YouTube, SoundCloud and your Spotify playlists, bends any song live with presets like slowed + reverb, and keeps your songs offline.
+It plays YouTube Music, YouTube and SoundCloud, and it can import your Spotify playlists. You can slow a song down, add reverb or turn it into nightcore while it's playing, and save songs to listen offline.
 
-**[Try the presets in your browser](https://alihayani.github.io/soulleak/)** · [Download](https://github.com/AliHayani/soulleak/releases) · [Code](https://github.com/AliHayani/soulleak)
+[Website](https://alihayani.github.io/soulleak/) · [Download](https://github.com/AliHayani/soulleak/releases) · [Code](https://github.com/AliHayani/soulleak)
 
 ## Other projects
 
-| Project | What it does | Built with |
-| :-- | :-- | :-- |
-| [GestionBibliotheque](https://github.com/AliHayani/GestionBibliotheque) | Book lending for a university library, with separate student and librarian accounts | C#, ASP.NET Core, EF Core, SQL Server |
-| [Onda-Project](https://github.com/AliHayani/Onda-Project) | A web platform where a team manages its procedures, with an AI support assistant | Python, Django, React, TypeScript |
+- [GestionBibliotheque](https://github.com/AliHayani/GestionBibliotheque): a school project to manage book loans in a university library. C#, ASP.NET Core, SQL Server.
+- [Onda-Project](https://github.com/AliHayani/Onda-Project): a web app to manage procedures, with an AI assistant for support questions. Django, React.
 
-## What I work with
+## Languages and tools
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-5b2bd6?style=for-the-badge&logo=javascript&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5b2bd6?style=for-the-badge&logo=typescript&logoColor=white)
@@ -29,8 +27,6 @@ A free music app for Windows. It plays YouTube Music, YouTube, SoundCloud and yo
 ![Django](https://img.shields.io/badge/Django-5b2bd6?style=for-the-badge&logo=django&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-5b2bd6?style=for-the-badge)
 ![Supabase](https://img.shields.io/badge/Supabase-5b2bd6?style=for-the-badge&logo=supabase&logoColor=white)
-
-## Activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AliHayani/AliHayani/output/snake-dark.svg">
